@@ -1,0 +1,15 @@
+Feature,Family,Raw field(s),Construction rule
+\texttt{\seqsplit{log\_mkt\_cap}},Size,\texttt{\seqsplit{cur\_mkt\_cap}},Log-positive transform of current market capitalisation.
+\texttt{\seqsplit{book\_to\_market}},Valuation,\texttt{\seqsplit{px\_to\_book\_ratio}},Positive inverse: $1 / \texttt{\seqsplit{px\_to\_book\_ratio}}$.
+\texttt{\seqsplit{mom1m}},Momentum,\texttt{\seqsplit{px\_last}},One-month return lag: \texttt{\seqsplit{ret.shift(1)}} after monthly return construction.
+\texttt{\seqsplit{mom12m}},Momentum,\texttt{\seqsplit{px\_last}},$(P_{t-2}/P_{t-12}) - 1$.
+\texttt{\seqsplit{chmom}},Momentum,\texttt{\seqsplit{px\_last}},Recent momentum minus earlier momentum: $(P_{t-2}/P_{t-6}-1) - (P_{t-7}/P_{t-12}-1)$.
+\texttt{\seqsplit{mom36m}},Momentum,\texttt{\seqsplit{px\_last}},$(P_{t-13}/P_{t-36}) - 1$.
+\texttt{\seqsplit{retvol}},Risk/volatility,\texttt{\seqsplit{px\_last}},Rolling standard deviation of monthly returns.
+\texttt{\seqsplit{turn}},Trading and liquidity,"\texttt{\seqsplit{px\_volume}}, \texttt{\seqsplit{eqy\_sh\_out}}",Share turnover: trading volume divided by shares outstanding.
+\texttt{\seqsplit{sd\_turn}},Trading and liquidity,\texttt{\seqsplit{turn}},Rolling standard deviation of turnover.
+\texttt{\seqsplit{dolvol}},Trading and liquidity,"\texttt{\seqsplit{px\_last}}, \texttt{\seqsplit{px\_volume}}","Log of price times volume, with zero values treated as missing."
+\texttt{\seqsplit{beta}},Risk/volatility,\texttt{\seqsplit{beta\_adj\_overridable}},Direct Bloomberg beta field.
+\texttt{\seqsplit{betasq}},Risk/volatility,\texttt{\seqsplit{beta}},Squared beta.
+\texttt{\seqsplit{ep}},Valuation,"\texttt{\seqsplit{is\_eps}}, \texttt{\seqsplit{px\_last}}",Earnings-to-price ratio.
+\texttt{\seqsplit{sp}},Valuation,"\texttt{\seqsplit{revenue\_per\_sh}}, \texttt{\seqsplit{px\_last}}",Sales-to-price ratio.

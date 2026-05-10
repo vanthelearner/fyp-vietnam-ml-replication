@@ -1,0 +1,13 @@
+Model,EW mean,VW mean,EW Sh.,VW Sh.,Panel,Series,Type,Mean,Excess,Vol.,Sharpe,Cum.
+RF (base),0.0296,0.0162,2.1743,0.7932,A. Model long-short spreads,,,,,,,
+GBRT (base),0.0277,0.0098,2.3227,0.6775,A. Model long-short spreads,,,,,,,
+EN (base),0.0273,0.0199,1.7547,0.8789,A. Model long-short spreads,,,,,,,
+PLS (base),0.0284,0.0256,1.8258,1.0804,A. Model long-short spreads,,,,,,,
+Huber full (base),0.0240,0.0144,2.0332,0.8562,A. Model long-short spreads,,,,,,,
+RF (macro),0.0196,0.0073,1.4365,0.4320,A. Model long-short spreads,,,,,,,
+GBRT (macro),0.0213,0.0101,1.8035,0.5184,A. Model long-short spreads,,,,,,,
+EN (macro),0.0297,0.0251,1.9194,1.1659,A. Model long-short spreads,,,,,,,
+PLS (macro),0.0269,0.0324,1.6657,1.2873,A. Model long-short spreads,,,,,,,
+Huber full (macro),0.0246,0.0166,2.1248,1.0253,A. Model long-short spreads,,,,,,,
+,,,,,B. Long-only market references,VN30 EW,VN long-only,0.0089,0.0070,0.0656,0.3700,0.9013
+,,,,,B. Long-only market references,VN30 VW,VN long-only,0.0090,0.0071,0.0639,0.3845,0.9438

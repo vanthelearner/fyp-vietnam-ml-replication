@@ -1,0 +1,9 @@
+model,split_id,status,notes
+ols3_huber_macro,1,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,2,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,3,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,4,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,5,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,6,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,7,ok,Fitted OLS-3 on train+validation with Huber loss.
+ols3_huber_macro,8,ok,Fitted OLS-3 on train+validation with Huber loss.

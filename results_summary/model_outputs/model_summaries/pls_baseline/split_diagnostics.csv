@@ -1,0 +1,9 @@
+model,split_id,status,notes
+pls_baseline,1,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,2,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,3,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,4,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,5,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,6,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,7,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_baseline,8,ok,Selected PLS components on validation RMSE and refit on train+validation.

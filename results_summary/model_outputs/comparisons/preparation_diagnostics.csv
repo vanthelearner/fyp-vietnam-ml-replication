@@ -1,0 +1,11 @@
+step,rows,details
+raw_input,116600,Original repaired dissertation panel.
+deduplicate_id_month,116600,Keep the last observed row inside each ticker-month before any modelling transforms.
+rebuild_targets,114363,Rebuilt lead returns directly from next-month observed ret; 1010 CSV target rows differed.
+drop_missing_target,114363,Keep rows with observed next-month excess return targets.
+feature_screen,114363,Selected 14 continuous features with coverage >= 75%.
+monthly_median_imputation,114363,Applied one monthly cross-sectional median fill pass to the selected continuous features.
+drop_residual_missing,114363,Dropped rows still missing required predictors or realised next-month returns after imputation.
+winsorise_and_rank_scale,114363,"Winsorised selected continuous predictors and the excess target, then rank-scaled predictors to [-1, 1]."
+macro_overlap_filter,99585,Restricted the prepared panel to the common macro_2008_2024_vn1y sample from 2008-09-30 to 2024-12-31.
+macro_merge,99585,Merged 8 month-level macro factors onto each stock-month row.

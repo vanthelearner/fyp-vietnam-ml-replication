@@ -1,0 +1,25 @@
+Feature,Family,Raw field(s),Construction rule
+\texttt{log\_mkt\_cap},Size,\texttt{cur\_mkt\_cap},Log-positive transform of current market capitalisation in the prep layer.
+\texttt{book\_to\_market},Valuation,\texttt{px\_to\_book\_ratio},Positive inverse: $1 / \texttt{px\_to\_book\_ratio}$.
+\texttt{mom1m},Momentum,\texttt{px\_last},One-month return lag: \texttt{ret.shift(1)} after monthly return construction.
+\texttt{mom12m},Momentum,\texttt{px\_last},$(P_{t-2}/P_{t-12}) - 1$.
+\texttt{chmom},Momentum,\texttt{px\_last},Recent momentum minus earlier momentum: $(P_{t-2}/P_{t-6}-1) - (P_{t-7}/P_{t-12}-1)$.
+\texttt{mom36m},Momentum,\texttt{px\_last},$(P_{t-13}/P_{t-36}) - 1$.
+\texttt{retvol},Risk/volatility,\texttt{px\_last},Rolling standard deviation of monthly returns.
+\texttt{turn},Trading/liquidity,"\texttt{px\_volume}, \texttt{eqy\_sh\_out}",Share turnover: trading volume divided by shares outstanding.
+\texttt{sd\_turn},Trading/liquidity,\texttt{turn},Rolling standard deviation of turnover.
+\texttt{dolvol},Trading/liquidity,"\texttt{px\_last}, \texttt{px\_volume}","Log of price times volume, with zero values treated as missing."
+\texttt{beta},Risk/volatility,\texttt{beta\_adj\_overridable},Direct Bloomberg beta field.
+\texttt{betasq},Risk/volatility,\texttt{beta},Squared beta.
+\texttt{ep},Valuation,"\texttt{is\_eps}, \texttt{px\_last}",Earnings-to-price ratio.
+\texttt{sp},Valuation,"\texttt{revenue\_per\_sh}, \texttt{px\_last}",Sales-to-price ratio.
+\texttt{age},Lifecycle,"\texttt{eqy\_init\_po\_dt}, \texttt{date}",Difference in months between the row month and the IPO month.
+\texttt{sector\_*},Sector controls,\texttt{industry\_sector},One-hot encoding of the Bloomberg industry sector field.
+\texttt{macro\_be\_me},Macro valuation/profitability,\texttt{be\_me},Monthly JKP country factor merged by month end.
+\texttt{macro\_bev\_mev},Macro valuation/profitability,\texttt{bev\_mev},Monthly JKP country factor merged by month end.
+\texttt{macro\_ocf\_at\_chg1},Macro valuation/profitability,\texttt{ocf\_at\_chg1},Monthly JKP country factor merged by month end.
+\texttt{macro\_qmj\_prof},Macro valuation/profitability,\texttt{qmj\_prof},Monthly JKP country factor merged by month end.
+\texttt{macro\_qmj\_safety},Macro risk,\texttt{qmj\_safety},Monthly JKP country factor merged by month end.
+\texttt{macro\_beta\_dimson\_21d},Macro risk,\texttt{beta\_dimson\_21d},Monthly JKP country factor merged by month end.
+\texttt{macro\_rvol\_21d},Macro risk,\texttt{rvol\_21d},Monthly JKP country factor merged by month end.
+\texttt{macro\_zero\_trades\_21d},Macro trading friction,\texttt{zero\_trades\_21d},Monthly JKP country factor merged by month end.

@@ -1,0 +1,21 @@
+Feature,Family,Mean share,Median share,Models present
+\texttt{\seqsplit{book\_to\_market}},Valuation,0.21821814892155736,0.1211302591979884,24
+\texttt{\seqsplit{ep}},Valuation,0.10185292796448826,0.06877225854079724,20
+\texttt{\seqsplit{mom12m}},Momentum,0.029660062255208598,0.026902751394009147,20
+\texttt{\seqsplit{mom36m}},Momentum,0.02725138382853868,0.01457976673293655,20
+\texttt{\seqsplit{mom1m}},Momentum,0.02699953910479563,0.00706859213134805,24
+\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0631112666779775,0.0375030245153023,20
+\texttt{\seqsplit{turn}},Trading/liquidity,0.030252495994356487,0.026236399637987302,20
+\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.08774057268281667,0.0802255510880159,10
+\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.06745605873118571,0.06915889959130235,10
+\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.05797639103113692,0.050877600432048156,10
+\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.20308001403618242,0.2083565126675257,10
+\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1279053244218945,0.1316456630331059,10
+\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0720985629102953,0.06662821606254185,10
+\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.06128886739244248,0.058802067427078095,10
+\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.087741003450718,0.07330827796387925,10
+\texttt{\seqsplit{betasq}},Risk,0.024236890513466162,0.01100981403439305,20
+\texttt{\seqsplit{retvol}},Risk,0.02393953293407947,0.0127419737775729,20
+\texttt{\seqsplit{beta}},Risk,0.023878349798422117,0.021613498092427498,20
+\texttt{\seqsplit{log\_mkt\_cap}},Size,0.055645902266169917,0.02506850751583875,24
+\texttt{\seqsplit{sector\_Financial}},Sector,0.027798480815808203,0.02012552383295025,20

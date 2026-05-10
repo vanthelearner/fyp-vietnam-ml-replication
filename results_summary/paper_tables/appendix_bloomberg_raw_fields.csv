@@ -1,0 +1,41 @@
+Raw field block,Bloomberg mnemonic,Bloomberg label,Role in raw panel,Final use in study
+Core price action,\texttt{\seqsplit{PX\_LAST}},Last price,Monthly price anchor,Target and price-based characteristics
+Core price action,\texttt{\seqsplit{PX\_OPEN}},Open price,Opening price snapshot,Exploratory only
+Core price action,\texttt{\seqsplit{PX\_HIGH}},High price,Intramonth high-price snapshot,Exploratory only
+Core price action,\texttt{\seqsplit{PX\_LOW}},Low price,Intramonth low-price snapshot,Exploratory only
+Core price action,\texttt{\seqsplit{DAY\_TO\_DAY\_TOT\_RETURN\_GROSS\_DVDS}},Daily total return (gross dividends),Total-return reference series,Exploratory only
+Core volume and size,\texttt{\seqsplit{PX\_VOLUME}},Trading volume,Trading-activity measure,Liquidity characteristics
+Core volume and size,\texttt{\seqsplit{CUR\_MKT\_CAP}},Current market capitalisation,Firm-size anchor,Size characteristic
+Core volume and size,\texttt{\seqsplit{EQY\_SH\_OUT}},Shares outstanding,Share-base measure,Liquidity characteristics
+Microstructure prices,\texttt{\seqsplit{PX\_BID}},Bid price,Quoted bid snapshot,Exploratory only
+Microstructure prices,\texttt{\seqsplit{PX\_MID}},Mid price,Quoted mid snapshot,Exploratory only
+Microstructure prices,\texttt{\seqsplit{PX\_ASK}},Ask price,Quoted ask snapshot,Exploratory only
+Bid-ask spreads,\texttt{\seqsplit{AVERAGE\_BID\_ASK\_SPREAD}},Average bid-ask spread,Quoted spread diagnostic,Exploratory only
+Bid-ask spreads,\texttt{\seqsplit{AVERAGE\_BID\_ASK\_SPREAD\_\%}},Average bid-ask spread (\%),Relative spread diagnostic,Exploratory only
+Bid-ask spreads,\texttt{\seqsplit{TIME\_WAVG\_BID\_ASK\_SPREAD}},Time-weighted bid-ask spread,Time-weighted spread diagnostic,Exploratory only
+Bid-ask spreads,\texttt{\seqsplit{TIME\_WAVG\_BID\_ASK\_SPREAD\_PCT}},Time-weighted bid-ask spread (\%),Relative time-weighted spread diagnostic,Exploratory only
+VWAP volume ratios,\texttt{\seqsplit{VWAP\_BID\_VOL\_PERCENTAGE}},VWAP bid volume (\%),Bid-side book-balance diagnostic,Exploratory only
+VWAP volume ratios,\texttt{\seqsplit{VWAP\_ASK\_VOL\_PERCENTAGE}},VWAP ask volume (\%),Ask-side book-balance diagnostic,Exploratory only
+RSI indicators,\texttt{\seqsplit{RSI\_3D}},RSI (3 day),Technical momentum diagnostic,Exploratory only
+RSI indicators,\texttt{\seqsplit{RSI\_9D}},RSI (9 day),Technical momentum diagnostic,Exploratory only
+RSI indicators,\texttt{\seqsplit{RSI\_14D}},RSI (14 day),Technical momentum diagnostic,Exploratory only
+RSI indicators,\texttt{\seqsplit{RSI\_30D}},RSI (30 day),Technical momentum diagnostic,Exploratory only
+Risk and momentum,\texttt{\seqsplit{REL\_SHR\_PX\_MOMENTUM}},Relative share price momentum,Bloomberg momentum indicator,Exploratory only
+Risk and momentum,\texttt{\seqsplit{BETA\_ADJ\_OVERRIDABLE}},Adjusted beta,Equity beta estimate,Risk characteristics
+Risk and momentum,\texttt{\seqsplit{VOLATILITY\_30D}},30-day volatility,Short-horizon volatility diagnostic,Exploratory only
+Risk and momentum,\texttt{\seqsplit{VOLATILITY\_90D}},90-day volatility,Longer-horizon volatility diagnostic,Exploratory only
+Per-share metrics,\texttt{\seqsplit{IS\_EPS}},Basic earnings per share,Per-share profitability measure,Valuation characteristics
+Per-share metrics,\texttt{\seqsplit{REVENUE\_PER\_SH}},Revenue per share,Per-share revenue measure,Valuation characteristics
+Per-share metrics,\texttt{\seqsplit{BOOK\_VAL\_PER\_SH}},Book value per share,Per-share balance-sheet measure,Exploratory only
+Per-share metrics,\texttt{\seqsplit{EQY\_DPS}},Dividends per share,Per-share payout measure,Exploratory only
+Valuation ratios,\texttt{\seqsplit{PX\_TO\_BOOK\_RATIO}},Price-to-book ratio,Valuation multiple,Valuation characteristics
+Valuation ratios,\texttt{\seqsplit{AVERAGE\_PRICE\_TO\_BOOK\_RATIO}},Average price-to-book ratio,Average valuation multiple,Exploratory only
+Valuation ratios,\texttt{\seqsplit{PE\_RATIO}},Price/earnings ratio,Earnings multiple,Exploratory only
+Valuation ratios,\texttt{\seqsplit{PX\_TO\_SALES\_RATIO}},Price/sales ratio,Sales multiple,Exploratory only
+Balance-sheet capital,\texttt{\seqsplit{BS\_TOT\_CAP}},Total capital,Balance-sheet scale measure,Exploratory only
+Balance-sheet capital,\texttt{\seqsplit{TOTAL\_EQUITY}},Total equity,Balance-sheet equity measure,Exploratory only
+Balance-sheet capital,\texttt{\seqsplit{TOT\_COMMON\_EQY}},Total common equity,Common equity measure,Exploratory only
+Balance-sheet capital,\texttt{\seqsplit{BS\_TOT\_ASSET}},Total assets,Balance-sheet asset measure,Exploratory only
+Static Bloomberg descriptors,\texttt{\seqsplit{INDUSTRY\_SECTOR}},Industry sector,Static sector classification,Sector controls
+Static Bloomberg descriptors,\texttt{\seqsplit{GICS\_SECTOR\_NAME}},GICS sector name,Supporting sector classification,Exploratory only
+Static Bloomberg descriptors,\texttt{\seqsplit{EQY\_INIT\_PO\_DT}},Initial public offering date,Listing-date descriptor,Age variable

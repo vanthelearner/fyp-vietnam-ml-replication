@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local environments and system files
+.DS_Store
+.env
+
+# Licensed or large research data
+data/raw/*
+data/reference/*
+data/processed/*
+outputs/*
+
+# Keep documented folder structure
+!data/raw/.gitkeep
+!data/raw/ml_ready/
+data/raw/ml_ready/*
+!data/raw/ml_ready/.gitkeep
+!data/reference/.gitkeep
+!data/processed/.gitkeep
+!outputs/.gitkeep
+
+# Private archives should not be committed
+private_archive/
+private_data/

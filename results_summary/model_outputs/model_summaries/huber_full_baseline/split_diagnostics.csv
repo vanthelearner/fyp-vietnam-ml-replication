@@ -1,0 +1,9 @@
+model,split_id,status,notes
+huber_full_baseline,1,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,2,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,3,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,4,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,5,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,6,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,7,ok,Fitted on train+validation with Huber loss.
+huber_full_baseline,8,ok,Fitted on train+validation with Huber loss.

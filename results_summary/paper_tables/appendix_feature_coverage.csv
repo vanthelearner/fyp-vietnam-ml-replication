@@ -1,0 +1,24 @@
+Feature,Source,Transform,Coverage share,Selected
+\texttt{\seqsplit{beta}},\texttt{\seqsplit{beta}},\texttt{\seqsplit{identity}},0.9863504804875702,Yes
+\texttt{\seqsplit{betasq}},\texttt{\seqsplit{betasq}},\texttt{\seqsplit{identity}},0.9863504804875702,Yes
+\texttt{\seqsplit{book\_to\_market}},\texttt{\seqsplit{px\_to\_book\_ratio}},\texttt{\seqsplit{positive\_inverse}},0.9977177933422524,Yes
+\texttt{\seqsplit{chmom}},\texttt{\seqsplit{chmom}},\texttt{\seqsplit{identity}},0.93647420931595,Yes
+\texttt{\seqsplit{dolvol}},\texttt{\seqsplit{dolvol}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{ep}},\texttt{\seqsplit{ep}},\texttt{\seqsplit{identity}},0.9803083165009662,Yes
+\texttt{\seqsplit{log\_mkt\_cap}},\texttt{\seqsplit{cur\_mkt\_cap}},\texttt{\seqsplit{log\_positive}},0.9999387913923208,Yes
+\texttt{\seqsplit{macro\_be\_me}},\texttt{\seqsplit{be\_me}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_beta\_dimson\_21d}},\texttt{\seqsplit{beta\_dimson\_21d}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_bev\_mev}},\texttt{\seqsplit{bev\_mev}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_ocf\_at\_chg1}},\texttt{\seqsplit{ocf\_at\_chg1}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_qmj\_prof}},\texttt{\seqsplit{qmj\_prof}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_qmj\_safety}},\texttt{\seqsplit{qmj\_safety}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_rvol\_21d}},\texttt{\seqsplit{rvol\_21d}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{macro\_zero\_trades\_21d}},\texttt{\seqsplit{zero\_trades\_21d}},\texttt{\seqsplit{identity}},1.0,Yes
+\texttt{\seqsplit{mom12m}},\texttt{\seqsplit{mom12m}},\texttt{\seqsplit{identity}},0.93647420931595,Yes
+\texttt{\seqsplit{mom1m}},\texttt{\seqsplit{mom1m}},\texttt{\seqsplit{identity}},0.9898656033857104,Yes
+\texttt{\seqsplit{mom36m}},\texttt{\seqsplit{mom36m}},\texttt{\seqsplit{identity}},0.8092215139511905,Yes
+\texttt{\seqsplit{retvol}},\texttt{\seqsplit{retvol}},\texttt{\seqsplit{identity}},0.93647420931595,Yes
+\texttt{\seqsplit{sd\_turn}},\texttt{\seqsplit{sd\_turn}},\texttt{\seqsplit{identity}},0.9417818700104056,Yes
+\texttt{\seqsplit{sp}},\texttt{\seqsplit{sp}},\texttt{\seqsplit{identity}},0.980483198237192,Yes
+\texttt{\seqsplit{turn}},\texttt{\seqsplit{turn}},\texttt{\seqsplit{identity}},0.9999387913923208,Yes
+\texttt{\seqsplit{age}},\texttt{\seqsplit{age}},\texttt{\seqsplit{identity}},0.1348950272378304,No

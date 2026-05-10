@@ -1,0 +1,413 @@
+Model,Rank,Feature,Family,Importance share
+OLS-3 (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.8483086219487109
+OLS-3 (baseline),2,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.1310775390617807
+OLS-3 (baseline),3,\texttt{\seqsplit{mom1m}},Momentum,0.0206138389895082
+OLS-3 Huber (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.6857372234867911
+OLS-3 Huber (baseline),2,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.2585937568097801
+OLS-3 Huber (baseline),3,\texttt{\seqsplit{mom1m}},Momentum,0.0556690197034288
+OLS full (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.2204793137080531
+OLS full (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.1605956087010492
+OLS full (baseline),3,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.1267774601737531
+OLS full (baseline),4,\texttt{\seqsplit{sector\_Financial}},Sector,0.077828319754238
+OLS full (baseline),5,\texttt{\seqsplit{retvol}},Risk,0.0533066637696873
+OLS full (baseline),6,\texttt{\seqsplit{turn}},Trading/liquidity,0.0491551486258175
+OLS full (baseline),7,\texttt{\seqsplit{mom12m}},Momentum,0.0426389756627312
+OLS full (baseline),8,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0392745358444412
+OLS full (baseline),9,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0392277579719477
+OLS full (baseline),10,\texttt{\seqsplit{mom36m}},Momentum,0.033022281674999
+OLS full (baseline),11,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0300427679484007
+OLS full (baseline),12,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0257450923221118
+OLS full (baseline),13,\texttt{\seqsplit{beta}},Risk,0.0234661457795081
+OLS full (baseline),14,\texttt{\seqsplit{sp}},Valuation,0.0188132285911453
+OLS full (baseline),15,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.016910082172398
+OLS full (baseline),16,\texttt{\seqsplit{betasq}},Risk,0.0157462307296971
+OLS full (baseline),17,\texttt{\seqsplit{chmom}},Momentum,0.0082804469110832
+OLS full (baseline),18,\texttt{\seqsplit{mom1m}},Momentum,0.00599956327897
+OLS full (baseline),19,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0050010084800997
+OLS full (baseline),20,\texttt{\seqsplit{sector\_Technology}},Sector,0.0023507982175833
+Huber full (baseline),1,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.1753314150631101
+Huber full (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.1379006220169672
+Huber full (baseline),3,\texttt{\seqsplit{book\_to\_market}},Valuation,0.1261218726829714
+Huber full (baseline),4,\texttt{\seqsplit{turn}},Trading/liquidity,0.0801650661259589
+Huber full (baseline),5,\texttt{\seqsplit{sector\_Financial}},Sector,0.0775144616823781
+Huber full (baseline),6,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0724411487662737
+Huber full (baseline),7,\texttt{\seqsplit{mom12m}},Momentum,0.0627032920804892
+Huber full (baseline),8,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0579780276120948
+Huber full (baseline),9,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0417001714303667
+Huber full (baseline),10,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0229980436706137
+Huber full (baseline),11,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0222117172512848
+Huber full (baseline),12,\texttt{\seqsplit{beta}},Risk,0.0186732702273423
+Huber full (baseline),13,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0149966557747159
+Huber full (baseline),14,\texttt{\seqsplit{mom36m}},Momentum,0.0145704569292543
+Huber full (baseline),15,\texttt{\seqsplit{sp}},Valuation,0.0142751962641337
+Huber full (baseline),16,\texttt{\seqsplit{retvol}},Risk,0.0117711214159089
+Huber full (baseline),17,\texttt{\seqsplit{betasq}},Risk,0.0101906996427116
+Huber full (baseline),18,\texttt{\seqsplit{chmom}},Momentum,0.0089392104438932
+Huber full (baseline),19,\texttt{\seqsplit{sector\_Energy}},Sector,0.0086623756075495
+Huber full (baseline),20,\texttt{\seqsplit{sector\_Technology}},Sector,0.0061107828251863
+Elastic net (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.3125744014953427
+Elastic net (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.287888159020493
+Elastic net (baseline),3,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.1059514754838137
+Elastic net (baseline),4,\texttt{\seqsplit{retvol}},Risk,0.0668594192226608
+Elastic net (baseline),5,\texttt{\seqsplit{mom12m}},Momentum,0.0508440430962308
+Elastic net (baseline),6,\texttt{\seqsplit{turn}},Trading/liquidity,0.0317360266628258
+Elastic net (baseline),7,\texttt{\seqsplit{mom36m}},Momentum,0.0286395828159749
+Elastic net (baseline),8,\texttt{\seqsplit{sector\_Financial}},Sector,0.0271507322405086
+Elastic net (baseline),9,\texttt{\seqsplit{beta}},Risk,0.0202492697006432
+Elastic net (baseline),10,\texttt{\seqsplit{chmom}},Momentum,0.0150642819965715
+Elastic net (baseline),11,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0146402943467721
+Elastic net (baseline),12,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0140448404272181
+Elastic net (baseline),13,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0101323843130609
+Elastic net (baseline),14,\texttt{\seqsplit{sp}},Valuation,0.0033340161273112
+Elastic net (baseline),15,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0030758416401326
+Elastic net (baseline),16,\texttt{\seqsplit{mom1m}},Momentum,0.0022193468212938
+Elastic net (baseline),17,\texttt{\seqsplit{betasq}},Risk,0.0020644210039082
+Elastic net (baseline),18,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0014875154121172
+Elastic net (baseline),19,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0005808735324076
+Elastic net (baseline),20,\texttt{\seqsplit{sector\_Energy}},Sector,0.0005237262998904
+PCR (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.2330568854388434
+PCR (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.1586252926473948
+PCR (baseline),3,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.1337388615858792
+PCR (baseline),4,\texttt{\seqsplit{sector\_Financial}},Sector,0.0592228124803888
+PCR (baseline),5,\texttt{\seqsplit{retvol}},Risk,0.0564508808501974
+PCR (baseline),6,\texttt{\seqsplit{mom36m}},Momentum,0.0479514827660108
+PCR (baseline),7,\texttt{\seqsplit{sp}},Valuation,0.0422863518643101
+PCR (baseline),8,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0420098125691257
+PCR (baseline),9,\texttt{\seqsplit{turn}},Trading/liquidity,0.0405971823495917
+PCR (baseline),10,\texttt{\seqsplit{mom12m}},Momentum,0.038907187054629
+PCR (baseline),11,\texttt{\seqsplit{beta}},Risk,0.0261966243362725
+PCR (baseline),12,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0226488365428489
+PCR (baseline),13,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0225893438719927
+PCR (baseline),14,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0217314238221422
+PCR (baseline),15,\texttt{\seqsplit{betasq}},Risk,0.016864207524871
+PCR (baseline),16,\texttt{\seqsplit{chmom}},Momentum,0.0111014074402838
+PCR (baseline),17,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0109588789811727
+PCR (baseline),18,\texttt{\seqsplit{mom1m}},Momentum,0.0068075383694073
+PCR (baseline),19,\texttt{\seqsplit{sector\_Communications}},Sector,0.0034698236022484
+PCR (baseline),20,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0022974228774
+PLS (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.2423040859011016
+PLS (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.194279421452992
+PLS (baseline),3,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.1185447186647011
+PLS (baseline),4,\texttt{\seqsplit{mom36m}},Momentum,0.0569172456882838
+PLS (baseline),5,\texttt{\seqsplit{sector\_Financial}},Sector,0.0538036781342451
+PLS (baseline),6,\texttt{\seqsplit{retvol}},Risk,0.0506777942914642
+PLS (baseline),7,\texttt{\seqsplit{mom12m}},Momentum,0.0502520425302075
+PLS (baseline),8,\texttt{\seqsplit{sp}},Valuation,0.0428795808528476
+PLS (baseline),9,\texttt{\seqsplit{turn}},Trading/liquidity,0.0349807915170138
+PLS (baseline),10,\texttt{\seqsplit{beta}},Risk,0.0254862453105859
+PLS (baseline),11,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0248522441259947
+PLS (baseline),12,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0215300566006286
+PLS (baseline),13,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0195475652825053
+PLS (baseline),14,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0188189907330815
+PLS (baseline),15,\texttt{\seqsplit{betasq}},Risk,0.0155217330108142
+PLS (baseline),16,\texttt{\seqsplit{chmom}},Momentum,0.0116936724463463
+PLS (baseline),17,\texttt{\seqsplit{mom1m}},Momentum,0.0073296458932888
+PLS (baseline),18,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0043451076275516
+PLS (baseline),19,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0021486721123616
+PLS (baseline),20,\texttt{\seqsplit{sector\_Energy}},Sector,0.0019703254368515
+GBRT (baseline),1,\texttt{\seqsplit{mom1m}},Momentum,0.1802973411167905
+GBRT (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.1625162871126613
+GBRT (baseline),3,\texttt{\seqsplit{book\_to\_market}},Valuation,0.1619876790192956
+GBRT (baseline),4,\texttt{\seqsplit{mom36m}},Momentum,0.0696602897192201
+GBRT (baseline),5,\texttt{\seqsplit{chmom}},Momentum,0.0612284657531574
+GBRT (baseline),6,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0545475356829803
+GBRT (baseline),7,\texttt{\seqsplit{mom12m}},Momentum,0.0524104700707483
+GBRT (baseline),8,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0504902300219428
+GBRT (baseline),9,\texttt{\seqsplit{turn}},Trading/liquidity,0.0466335141501099
+GBRT (baseline),10,\texttt{\seqsplit{betasq}},Risk,0.0444982492283712
+GBRT (baseline),11,\texttt{\seqsplit{retvol}},Risk,0.0330088405504305
+GBRT (baseline),12,\texttt{\seqsplit{beta}},Risk,0.0233197503691741
+GBRT (baseline),13,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0223180171224345
+GBRT (baseline),14,\texttt{\seqsplit{sector\_Financial}},Sector,0.0153168931699185
+GBRT (baseline),15,\texttt{\seqsplit{sp}},Valuation,0.0098307261240397
+GBRT (baseline),16,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0039807775854284
+GBRT (baseline),17,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0030194905283402
+GBRT (baseline),18,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0027510402101834
+GBRT (baseline),19,\texttt{\seqsplit{sector\_Energy}},Sector,0.0006696892874209
+GBRT (baseline),20,\texttt{\seqsplit{sector\_Communications}},Sector,0.0006645256110545
+Random forest (baseline),1,\texttt{\seqsplit{ep}},Valuation,0.3508716379039043
+Random forest (baseline),2,\texttt{\seqsplit{book\_to\_market}},Valuation,0.2538213804999124
+Random forest (baseline),3,\texttt{\seqsplit{mom1m}},Momentum,0.0892338152507793
+Random forest (baseline),4,\texttt{\seqsplit{mom12m}},Momentum,0.0689629599222163
+Random forest (baseline),5,\texttt{\seqsplit{mom36m}},Momentum,0.0463006240007243
+Random forest (baseline),6,\texttt{\seqsplit{beta}},Risk,0.0331607685156409
+Random forest (baseline),7,\texttt{\seqsplit{sp}},Valuation,0.030662209068664
+Random forest (baseline),8,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.025201107537008
+Random forest (baseline),9,\texttt{\seqsplit{chmom}},Momentum,0.0202640359919449
+Random forest (baseline),10,\texttt{\seqsplit{retvol}},Risk,0.0199128284387541
+Random forest (baseline),11,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0171323866324831
+Random forest (baseline),12,\texttt{\seqsplit{betasq}},Risk,0.0166600634536751
+Random forest (baseline),13,\texttt{\seqsplit{turn}},Trading/liquidity,0.0150739290645382
+Random forest (baseline),14,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0051176779310722
+Random forest (baseline),15,\texttt{\seqsplit{sector\_Financial}},Sector,0.0032472196545039
+Random forest (baseline),16,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0011874507162218
+Random forest (baseline),17,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0010821320038507
+Random forest (baseline),18,\texttt{\seqsplit{sector\_Utilities}},Sector,0.0008219458823396
+Random forest (baseline),19,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0004974933238035
+Random forest (baseline),20,\texttt{\seqsplit{sector\_Energy}},Sector,0.0004252702481552
+NN (1 layer) (baseline),1,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.2226638616917893
+NN (1 layer) (baseline),2,\texttt{\seqsplit{betasq}},Risk,0.1251047537739709
+NN (1 layer) (baseline),3,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.100130587275319
+NN (1 layer) (baseline),4,\texttt{\seqsplit{beta}},Risk,0.0898417575707196
+NN (1 layer) (baseline),5,\texttt{\seqsplit{turn}},Trading/liquidity,0.0677772832971844
+NN (1 layer) (baseline),6,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0549761780651997
+NN (1 layer) (baseline),7,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0523354968446146
+NN (1 layer) (baseline),8,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.036611526041158
+NN (1 layer) (baseline),9,\texttt{\seqsplit{sector\_Financial}},Sector,0.0355944453128018
+NN (1 layer) (baseline),10,\texttt{\seqsplit{mom1m}},Momentum,0.0345731800573741
+NN (1 layer) (baseline),11,\texttt{\seqsplit{mom36m}},Momentum,0.0337146815734116
+NN (1 layer) (baseline),12,\texttt{\seqsplit{ep}},Valuation,0.0313815115810947
+NN (1 layer) (baseline),13,\texttt{\seqsplit{mom12m}},Momentum,0.0304778090343792
+NN (1 layer) (baseline),14,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0151445223342985
+NN (1 layer) (baseline),15,\texttt{\seqsplit{sp}},Valuation,0.0126427000152327
+NN (1 layer) (baseline),16,\texttt{\seqsplit{retvol}},Risk,0.0123846212025086
+NN (1 layer) (baseline),17,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0122771565582418
+NN (1 layer) (baseline),18,\texttt{\seqsplit{chmom}},Momentum,0.0109953485205232
+NN (1 layer) (baseline),19,\texttt{\seqsplit{sector\_Energy}},Sector,0.007195553491184
+NN (1 layer) (baseline),20,\texttt{\seqsplit{sector\_Communications}},Sector,0.0054369786500319
+NN (2 layers) (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.1161386457130054
+NN (2 layers) (baseline),2,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.086731518911514
+NN (2 layers) (baseline),3,\texttt{\seqsplit{betasq}},Risk,0.0833916631929824
+NN (2 layers) (baseline),4,\texttt{\seqsplit{beta}},Risk,0.0730389183009438
+NN (2 layers) (baseline),5,\texttt{\seqsplit{ep}},Valuation,0.0705755739369111
+NN (2 layers) (baseline),6,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0652013792801628
+NN (2 layers) (baseline),7,\texttt{\seqsplit{mom36m}},Momentum,0.0622324081188082
+NN (2 layers) (baseline),8,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0593887592009424
+NN (2 layers) (baseline),9,\texttt{\seqsplit{mom1m}},Momentum,0.0517345746930724
+NN (2 layers) (baseline),10,\texttt{\seqsplit{turn}},Trading/liquidity,0.0467267244949063
+NN (2 layers) (baseline),11,\texttt{\seqsplit{sector\_Financial}},Sector,0.0394257885182591
+NN (2 layers) (baseline),12,\texttt{\seqsplit{sp}},Valuation,0.0385507475024973
+NN (2 layers) (baseline),13,\texttt{\seqsplit{retvol}},Risk,0.0365083643208794
+NN (2 layers) (baseline),14,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0336156942658399
+NN (2 layers) (baseline),15,\texttt{\seqsplit{chmom}},Momentum,0.0335334126981054
+NN (2 layers) (baseline),16,\texttt{\seqsplit{mom12m}},Momentum,0.0313394219740897
+NN (2 layers) (baseline),17,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0190125308596826
+NN (2 layers) (baseline),18,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0185734666182718
+NN (2 layers) (baseline),19,\texttt{\seqsplit{sector\_Energy}},Sector,0.0099633623302517
+NN (2 layers) (baseline),20,\texttt{\seqsplit{sector\_Communications}},Sector,0.0087032287832733
+NN (3 layers) (baseline),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.1279413754119624
+NN (3 layers) (baseline),2,\texttt{\seqsplit{ep}},Valuation,0.0829059590455766
+NN (3 layers) (baseline),3,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0740702025643274
+NN (3 layers) (baseline),4,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0719179446055796
+NN (3 layers) (baseline),5,\texttt{\seqsplit{mom1m}},Momentum,0.0671285861837715
+NN (3 layers) (baseline),6,\texttt{\seqsplit{mom36m}},Momentum,0.0663643102154185
+NN (3 layers) (baseline),7,\texttt{\seqsplit{betasq}},Risk,0.0650792665707765
+NN (3 layers) (baseline),8,\texttt{\seqsplit{turn}},Trading/liquidity,0.0546929015587946
+NN (3 layers) (baseline),9,\texttt{\seqsplit{retvol}},Risk,0.0530801034392239
+NN (3 layers) (baseline),10,\texttt{\seqsplit{mom12m}},Momentum,0.0514969150344895
+NN (3 layers) (baseline),11,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0427331817233958
+NN (3 layers) (baseline),12,\texttt{\seqsplit{chmom}},Momentum,0.0420714723598019
+NN (3 layers) (baseline),13,\texttt{\seqsplit{beta}},Risk,0.0345680433638667
+NN (3 layers) (baseline),14,\texttt{\seqsplit{sp}},Valuation,0.0322762435823554
+NN (3 layers) (baseline),15,\texttt{\seqsplit{sector\_Financial}},Sector,0.0308452864577018
+NN (3 layers) (baseline),16,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0257469329532208
+NN (3 layers) (baseline),17,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0248570294047206
+NN (3 layers) (baseline),18,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0236629568574143
+NN (3 layers) (baseline),19,\texttt{\seqsplit{sector\_Energy}},Sector,0.0097642294906547
+NN (3 layers) (baseline),20,\texttt{\seqsplit{sector\_Communications}},Sector,0.0066937559577873
+OLS-3 (macro),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.8483086219487109
+OLS-3 (macro),2,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.1310775390617807
+OLS-3 (macro),3,\texttt{\seqsplit{mom1m}},Momentum,0.0206138389895082
+OLS-3 Huber (macro),1,\texttt{\seqsplit{book\_to\_market}},Valuation,0.6857372234867911
+OLS-3 Huber (macro),2,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.2585937568097801
+OLS-3 Huber (macro),3,\texttt{\seqsplit{mom1m}},Momentum,0.0556690197034288
+OLS full (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.2732471265401061
+OLS full (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1286846577139116
+OLS full (macro),3,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0746058909413055
+OLS full (macro),4,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0661476596662973
+OLS full (macro),5,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0576345673760727
+OLS full (macro),6,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0571661080186996
+OLS full (macro),7,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0570745381228781
+OLS full (macro),8,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0546627196971707
+OLS full (macro),9,\texttt{\seqsplit{ep}},Valuation,0.0412859667689486
+OLS full (macro),10,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0330533372819178
+OLS full (macro),11,\texttt{\seqsplit{sector\_Financial}},Sector,0.0214347943434545
+OLS full (macro),12,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0177879725714202
+OLS full (macro),13,\texttt{\seqsplit{retvol}},Risk,0.0137186379573187
+OLS full (macro),14,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0134069543120442
+OLS full (macro),15,\texttt{\seqsplit{turn}},Trading/liquidity,0.0127395239058182
+OLS full (macro),16,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0115527763032572
+OLS full (macro),17,\texttt{\seqsplit{mom12m}},Momentum,0.0109859319800123
+OLS full (macro),18,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0101044675439521
+OLS full (macro),19,\texttt{\seqsplit{mom36m}},Momentum,0.008469424849157
+OLS full (macro),20,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0066351016775846
+Huber full (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.2418259599485112
+Huber full (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1410317874126042
+Huber full (macro),3,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.07757396266632
+Huber full (macro),4,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0717561851654445
+Huber full (macro),5,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0683655712009165
+Huber full (macro),6,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0604380268354566
+Huber full (macro),7,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0518852848669412
+Huber full (macro),8,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0444543250428515
+Huber full (macro),9,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0372789032306217
+Huber full (macro),10,\texttt{\seqsplit{ep}},Valuation,0.0365029370778756
+Huber full (macro),11,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0260993825824557
+Huber full (macro),12,\texttt{\seqsplit{turn}},Trading/liquidity,0.0207393435690282
+Huber full (macro),13,\texttt{\seqsplit{sector\_Financial}},Sector,0.0189125406389906
+Huber full (macro),14,\texttt{\seqsplit{mom12m}},Momentum,0.0173624714147721
+Huber full (macro),15,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0161307221903051
+Huber full (macro),16,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0142926540794401
+Huber full (macro),17,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0096424895807563
+Huber full (macro),18,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0063108108459452
+Huber full (macro),19,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.0062574872912386
+Huber full (macro),20,\texttt{\seqsplit{beta}},Risk,0.0058855439419852
+Elastic net (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.2760352602824505
+Elastic net (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1872340575420021
+Elastic net (macro),3,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0949110606244516
+Elastic net (macro),4,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0788201428040698
+Elastic net (macro),5,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0649533410812361
+Elastic net (macro),6,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0626200748837153
+Elastic net (macro),7,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0609310230208829
+Elastic net (macro),8,\texttt{\seqsplit{ep}},Valuation,0.0488322898565567
+Elastic net (macro),9,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0222881829464887
+Elastic net (macro),10,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0186954214547135
+Elastic net (macro),11,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0177565057056129
+Elastic net (macro),12,\texttt{\seqsplit{sector\_Financial}},Sector,0.0175821792972429
+Elastic net (macro),13,\texttt{\seqsplit{retvol}},Risk,0.0098603110673728
+Elastic net (macro),14,\texttt{\seqsplit{mom36m}},Momentum,0.0065696541849589
+Elastic net (macro),15,\texttt{\seqsplit{beta}},Risk,0.0051770323674634
+Elastic net (macro),16,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0045113490743497
+Elastic net (macro),17,\texttt{\seqsplit{mom12m}},Momentum,0.0039985491812347
+Elastic net (macro),18,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0037731805676949
+Elastic net (macro),19,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0036889363044642
+Elastic net (macro),20,\texttt{\seqsplit{sp}},Valuation,0.001947265514872
+PCR (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.3129633399235983
+PCR (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1423436436923341
+PCR (macro),3,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0914441724341917
+PCR (macro),4,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0708620578856892
+PCR (macro),5,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0633252742667014
+PCR (macro),6,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0566850258080378
+PCR (macro),7,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0540400085448261
+PCR (macro),8,\texttt{\seqsplit{book\_to\_market}},Valuation,0.041495776431964
+PCR (macro),9,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0333223649496997
+PCR (macro),10,\texttt{\seqsplit{ep}},Valuation,0.0317110449941213
+PCR (macro),11,\texttt{\seqsplit{sector\_Financial}},Sector,0.0144799905547987
+PCR (macro),12,\texttt{\seqsplit{mom36m}},Momentum,0.0144625915410471
+PCR (macro),13,\texttt{\seqsplit{sp}},Valuation,0.0111355076227803
+PCR (macro),14,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0093747622039381
+PCR (macro),15,\texttt{\seqsplit{retvol}},Risk,0.0090385454124563
+PCR (macro),16,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0071714995255519
+PCR (macro),17,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.006430968092793
+PCR (macro),18,\texttt{\seqsplit{beta}},Risk,0.0057015393814942
+PCR (macro),19,\texttt{\seqsplit{betasq}},Risk,0.0039637209644511
+PCR (macro),20,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.003910962302139
+PLS (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.2206833055477367
+PLS (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1346066683523002
+PLS (macro),3,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.119681630790656
+PLS (macro),4,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0911723429367557
+PLS (macro),5,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.081630959371962
+PLS (macro),6,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0761758086981302
+PLS (macro),7,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0631762286635069
+PLS (macro),8,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0593919082430085
+PLS (macro),9,\texttt{\seqsplit{ep}},Valuation,0.0349073397726196
+PLS (macro),10,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0334564373273904
+PLS (macro),11,\texttt{\seqsplit{retvol}},Risk,0.0130993263526372
+PLS (macro),12,\texttt{\seqsplit{mom12m}},Momentum,0.0111958618704663
+PLS (macro),13,\texttt{\seqsplit{mom36m}},Momentum,0.0086920447032566
+PLS (macro),14,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0078841891815142
+PLS (macro),15,\texttt{\seqsplit{sp}},Valuation,0.0069100057564761
+PLS (macro),16,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0055959013611563
+PLS (macro),17,\texttt{\seqsplit{turn}},Trading/liquidity,0.0046137079096344
+PLS (macro),18,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0042470123688944
+PLS (macro),19,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0042260026363029
+PLS (macro),20,\texttt{\seqsplit{sector\_Financial}},Sector,0.0039852110234962
+GBRT (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.1960297197873147
+GBRT (macro),2,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1749577055247634
+GBRT (macro),3,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.1042495666946746
+GBRT (macro),4,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.100367100784907
+GBRT (macro),5,\texttt{\seqsplit{ep}},Valuation,0.0938315117371712
+GBRT (macro),6,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0839044140689692
+GBRT (macro),7,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0648258695667603
+GBRT (macro),8,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0494241510214473
+GBRT (macro),9,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0311240340985204
+GBRT (macro),10,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0264785609211563
+GBRT (macro),11,\texttt{\seqsplit{mom12m}},Momentum,0.0209187325937447
+GBRT (macro),12,\texttt{\seqsplit{turn}},Trading/liquidity,0.0099303848731259
+GBRT (macro),13,\texttt{\seqsplit{sp}},Valuation,0.0089768201617106
+GBRT (macro),14,\texttt{\seqsplit{mom36m}},Momentum,0.0076187982211507
+GBRT (macro),15,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0044387628176834
+GBRT (macro),16,\texttt{\seqsplit{chmom}},Momentum,0.0042990797723317
+GBRT (macro),17,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0037832749478027
+GBRT (macro),18,\texttt{\seqsplit{retvol}},Risk,0.003543939358822
+GBRT (macro),19,\texttt{\seqsplit{beta}},Risk,0.0034556567731612
+GBRT (macro),20,\texttt{\seqsplit{mom1m}},Momentum,0.0032126228928854
+Random forest (macro),1,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.1944345153385128
+Random forest (macro),2,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.161584569284419
+Random forest (macro),3,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.1119485137486274
+Random forest (macro),4,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1080205701538244
+Random forest (macro),5,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0988875814781442
+Random forest (macro),6,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0671087724587864
+Random forest (macro),7,\texttt{\seqsplit{ep}},Valuation,0.0669689431446834
+Random forest (macro),8,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0397207042222182
+Random forest (macro),9,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0332991316292994
+Random forest (macro),10,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0329675667448062
+Random forest (macro),11,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0150274033746869
+Random forest (macro),12,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0131617622302748
+Random forest (macro),13,\texttt{\seqsplit{turn}},Trading/liquidity,0.0083879495577906
+Random forest (macro),14,\texttt{\seqsplit{retvol}},Risk,0.007095734149186
+Random forest (macro),15,\texttt{\seqsplit{betasq}},Risk,0.0068671711420191
+Random forest (macro),16,\texttt{\seqsplit{mom36m}},Momentum,0.0067111082635384
+Random forest (macro),17,\texttt{\seqsplit{beta}},Risk,0.0053730436664661
+Random forest (macro),18,\texttt{\seqsplit{mom1m}},Momentum,0.004814692679839
+Random forest (macro),19,\texttt{\seqsplit{mom12m}},Momentum,0.0045977222531404
+Random forest (macro),20,\texttt{\seqsplit{sp}},Valuation,0.004582299363089
+NN (1 layer) (macro),1,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.1507009386881577
+NN (1 layer) (macro),2,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.1254691206346492
+NN (1 layer) (macro),3,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.1088159914386553
+NN (1 layer) (macro),4,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0757544980420693
+NN (1 layer) (macro),5,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0665616140171602
+NN (1 layer) (macro),6,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0547455441486219
+NN (1 layer) (macro),7,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0519859342255996
+NN (1 layer) (macro),8,\texttt{\seqsplit{betasq}},Risk,0.0433997626108761
+NN (1 layer) (macro),9,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0423632926210878
+NN (1 layer) (macro),10,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.035730809533461
+NN (1 layer) (macro),11,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0352853448083864
+NN (1 layer) (macro),12,\texttt{\seqsplit{beta}},Risk,0.0350961381634947
+NN (1 layer) (macro),13,\texttt{\seqsplit{turn}},Trading/liquidity,0.0282286431381886
+NN (1 layer) (macro),14,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0224855955430944
+NN (1 layer) (macro),15,\texttt{\seqsplit{sector\_Financial}},Sector,0.0201873417945333
+NN (1 layer) (macro),16,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0128941114909144
+NN (1 layer) (macro),17,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0115370436751121
+NN (1 layer) (macro),18,"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",Sector,0.011123746937242
+NN (1 layer) (macro),19,"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",Sector,0.0097672437983404
+NN (1 layer) (macro),20,\texttt{\seqsplit{sp}},Valuation,0.0083903377207562
+NN (2 layers) (macro),1,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.1385154282054314
+NN (2 layers) (macro),2,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.1212150833653005
+NN (2 layers) (macro),3,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.0995450507378962
+NN (2 layers) (macro),4,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.0939329792180579
+NN (2 layers) (macro),5,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0912474075530471
+NN (2 layers) (macro),6,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0843377629775851
+NN (2 layers) (macro),7,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0619391799839979
+NN (2 layers) (macro),8,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.0569909848663355
+NN (2 layers) (macro),9,\texttt{\seqsplit{turn}},Trading/liquidity,0.024244156137786
+NN (2 layers) (macro),10,\texttt{\seqsplit{beta}},Risk,0.0229777264842118
+NN (2 layers) (macro),11,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.020224210248208
+NN (2 layers) (macro),12,\texttt{\seqsplit{sector\_Financial}},Sector,0.0166703684282843
+NN (2 layers) (macro),13,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0150104381061088
+NN (2 layers) (macro),14,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0137008319154046
+NN (2 layers) (macro),15,\texttt{\seqsplit{book\_to\_market}},Valuation,0.0123138646587724
+NN (2 layers) (macro),16,\texttt{\seqsplit{mom1m}},Momentum,0.0120347034995531
+NN (2 layers) (macro),17,\texttt{\seqsplit{mom12m}},Momentum,0.0114267202713256
+NN (2 layers) (macro),18,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0113208515009133
+NN (2 layers) (macro),19,\texttt{\seqsplit{chmom}},Momentum,0.0112245674397255
+NN (2 layers) (macro),20,\texttt{\seqsplit{ep}},Valuation,0.011064455390828
+NN (3 layers) (macro),1,\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,0.1234166876751423
+NN (3 layers) (macro),2,\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,0.1153472073689597
+NN (3 layers) (macro),3,\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,0.0963671775222143
+NN (3 layers) (macro),4,\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,0.0829377168312047
+NN (3 layers) (macro),5,\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,0.0808136043877486
+NN (3 layers) (macro),6,\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,0.0728557164678058
+NN (3 layers) (macro),7,\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,0.0593692247061319
+NN (3 layers) (macro),8,\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,0.0411588411801209
+NN (3 layers) (macro),9,\texttt{\seqsplit{sector\_Industrial}},Sector,0.0291763292564191
+NN (3 layers) (macro),10,\texttt{\seqsplit{ep}},Valuation,0.0263962733781614
+NN (3 layers) (macro),11,\texttt{\seqsplit{log\_mkt\_cap}},Size,0.0249359074946695
+NN (3 layers) (macro),12,\texttt{\seqsplit{turn}},Trading/liquidity,0.0238864757502996
+NN (3 layers) (macro),13,\texttt{\seqsplit{mom12m}},Momentum,0.0233276937536391
+NN (3 layers) (macro),14,\texttt{\seqsplit{sp}},Valuation,0.0226830324018527
+NN (3 layers) (macro),15,\texttt{\seqsplit{book\_to\_market}},Valuation,0.021102394868586
+NN (3 layers) (macro),16,\texttt{\seqsplit{sd\_turn}},Trading/liquidity,0.0207329342797035
+NN (3 layers) (macro),17,\texttt{\seqsplit{sector\_Financial}},Sector,0.0200637058713672
+NN (3 layers) (macro),18,\texttt{\seqsplit{beta}},Risk,0.0160578302657937
+NN (3 layers) (macro),19,\texttt{\seqsplit{mom36m}},Momentum,0.0145890765366188
+NN (3 layers) (macro),20,\texttt{\seqsplit{dolvol}},Trading/liquidity,0.0139905276020619

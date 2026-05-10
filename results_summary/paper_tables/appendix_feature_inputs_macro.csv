@@ -1,0 +1,9 @@
+Feature,Family,Raw field(s),Role in model matrix
+\texttt{\seqsplit{macro\_be\_me}},Macro valuation/profitability,\texttt{\seqsplit{be\_me}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_beta\_dimson\_21d}},Macro risk,\texttt{\seqsplit{beta\_dimson\_21d}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_bev\_mev}},Macro valuation/profitability,\texttt{\seqsplit{bev\_mev}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_ocf\_at\_chg1}},Macro valuation/profitability,\texttt{\seqsplit{ocf\_at\_chg1}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_qmj\_prof}},Macro valuation/profitability,\texttt{\seqsplit{qmj\_prof}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_qmj\_safety}},Macro risk,\texttt{\seqsplit{qmj\_safety}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_rvol\_21d}},Macro risk,\texttt{\seqsplit{rvol\_21d}},Monthly JKP country factor merged by month end.
+\texttt{\seqsplit{macro\_zero\_trades\_21d}},Macro trading friction,\texttt{\seqsplit{zero\_trades\_21d}},Monthly JKP country factor merged by month end.

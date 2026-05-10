@@ -1,0 +1,9 @@
+model,split_id,status,notes
+elastic_net_baseline,1,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,2,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,3,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,4,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,5,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,6,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,7,ok,Selected alpha on validation RMSE and refit on train+validation.
+elastic_net_baseline,8,ok,Selected alpha on validation RMSE and refit on train+validation.

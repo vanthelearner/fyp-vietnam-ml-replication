@@ -1,0 +1,10 @@
+Dummy variable,Raw field(s),Role in model matrix
+\texttt{\seqsplit{sector\_Communications}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Communications.
+"\texttt{\seqsplit{sector\_Consumer, Cyclical}}",\texttt{\seqsplit{industry\_sector}},"Indicator for Bloomberg industry sector = Consumer, Cyclical."
+"\texttt{\seqsplit{sector\_Consumer, Non-cyclical}}",\texttt{\seqsplit{industry\_sector}},"Indicator for Bloomberg industry sector = Consumer, Non-cyclical."
+\texttt{\seqsplit{sector\_Diversified}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Diversified.
+\texttt{\seqsplit{sector\_Energy}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Energy.
+\texttt{\seqsplit{sector\_Financial}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Financial.
+\texttt{\seqsplit{sector\_Industrial}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Industrial.
+\texttt{\seqsplit{sector\_Technology}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Technology.
+\texttt{\seqsplit{sector\_Utilities}},\texttt{\seqsplit{industry\_sector}},Indicator for Bloomberg industry sector = Utilities.

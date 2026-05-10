@@ -1,0 +1,9 @@
+model,split_id,status,notes
+huber_full_macro,1,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,2,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,3,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,4,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,5,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,6,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,7,ok,Fitted on train+validation with Huber loss.
+huber_full_macro,8,ok,Fitted on train+validation with Huber loss.

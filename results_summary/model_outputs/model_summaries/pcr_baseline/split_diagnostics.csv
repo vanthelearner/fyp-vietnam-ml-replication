@@ -1,0 +1,9 @@
+model,split_id,status,notes
+pcr_baseline,1,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,2,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,3,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,4,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,5,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,6,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,7,ok,Selected PCR components on validation RMSE and refit on train+validation.
+pcr_baseline,8,ok,Selected PCR components on validation RMSE and refit on train+validation.

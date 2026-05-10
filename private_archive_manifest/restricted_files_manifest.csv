@@ -1,0 +1,8 @@
+path_in_private_archive,entry_type,category,size_bytes,file_count,sha256,public_status,reason
+data/raw/ml_ready/Vietnam_ML_Master.csv,file,raw_bloomberg_panel,67116007,1,ea4eececdd22767770526c329eac99029fb65e3b398be2dd9f2c2d007ec84fe1,ignored_by_git,Licensed Bloomberg-derived stock panel; local handover only.
+data/reference/SPGlobal_MarketCharts_02-May-2026.xlsx,file,raw_capital_iq_workbook,120406,1,61a673e6737cd354490821da9a0b3f28ef5ce568a022b7aafd2b8d84b0ed7de6,ignored_by_git,S&P Global Capital IQ export; local handover only.
+data/reference/risk_free.csv,file,derived_vn1y_rate,105469,1,314c395a31cc69038e9c738920b80f1a3aa4b438aab3c4faf64924adb9255c2a,ignored_by_git,Derived from the Capital IQ Vietnam one-year benchmark; local handover only.
+data/reference/vnm_all_factors_monthly_vw_cap.csv,file,derived_macro_factor_file,1477574,1,fe368f456e424ee2ef375481fda1b980af4be722bc3e2be7b8d18994c9913561,ignored_by_git,Vietnam macro factor input; local handover only.
+data/processed/vietnam/macro_2008_2024_vn1y/prepared_panel.csv,file,processed_model_panel,100266769,1,fffd1d7a94534903888c39862b6750040ed663d9c6c6a8eb5c7e88021f5033d9,ignored_by_git,Processed stock-month model panel; local handover only.
+outputs/vietnam/macro_2008_2024_vn1y,directory,full_model_outputs,803031831,881,,ignored_by_git,"Full predictions, decile membership, portfolio outputs and comparison files; local handover only."
+outputs/benchmarks/vn30_sp500_2016_2024,directory,benchmark_outputs,2671113,11,,ignored_by_git,Full VN30-style benchmark outputs; local handover only.

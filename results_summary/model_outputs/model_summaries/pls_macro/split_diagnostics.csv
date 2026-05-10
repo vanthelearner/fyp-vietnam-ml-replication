@@ -1,0 +1,9 @@
+model,split_id,status,notes
+pls_macro,1,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,2,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,3,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,4,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,5,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,6,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,7,ok,Selected PLS components on validation RMSE and refit on train+validation.
+pls_macro,8,ok,Selected PLS components on validation RMSE and refit on train+validation.

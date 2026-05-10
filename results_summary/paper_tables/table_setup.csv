@@ -1,0 +1,11 @@
+Item,Value
+Analysis window,2008-09-30 to 2024-12-31
+Months in common sample,184
+Stock-month observations,99585
+Stocks,695
+Predictor count,23 baseline (14 stock-level + 9 sector dummies); 31 with macro
+Rolling design,60 train / 24 validation / 12 test months
+Number of rolling splits,8
+Scored test months,96
+Prediction target,Next-month stock-level excess return
+Baseline versus macro comparison,Same stock-month rows; macro appends 8 country-factor series

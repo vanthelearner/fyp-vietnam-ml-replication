@@ -1,0 +1,9 @@
+model,split_id,status,notes
+gbrt_baseline,1,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,2,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,3,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,4,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,5,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,6,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,7,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.
+gbrt_baseline,8,ok,Selected GBRT hyperparameters on validation Huber loss and refit on train+validation.

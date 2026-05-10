@@ -1,0 +1,9 @@
+model,split_id,status,notes
+random_forest_macro,1,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,2,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,3,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,4,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,5,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,6,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,7,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.
+random_forest_macro,8,ok,Selected max_depth and max_features on validation MSE and refit on train+validation.

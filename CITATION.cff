@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the dissertation and this repository."
+title: "Replication code for machine learning return prediction in the Vietnam equity market"
+authors:
+  - family-names: Nguyen
+    given-names: Van Duc
+version: 1.0.0
+date-released: 2026-05-10
+license: MIT
+repository-code: "https://github.com/vanthelearner/fyp-vietnam-ml-replication"
+abstract: "Code and aggregate evidence for an undergraduate dissertation studying machine-learning return prediction in the Vietnam equity market using a local Vietnam one-year bond benchmark as the risk-free-rate proxy."

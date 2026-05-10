@@ -1,0 +1,9 @@
+model,split_id,status,notes
+ols_full_macro,1,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,2,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,3,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,4,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,5,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,6,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,7,ok,Fitted plain full-characteristic OLS on train+validation.
+ols_full_macro,8,ok,Fitted plain full-characteristic OLS on train+validation.

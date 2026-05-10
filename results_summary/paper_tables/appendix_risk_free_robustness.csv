@@ -1,0 +1,3 @@
+Specification,Prepared rows,Prediction rows,Best $R^2_{OOS}$ model,Best $R^2_{OOS}$,Best VW spread model,Best VW Sharpe
+VN1Y main,99585,61575,\texttt{\seqsplit{elastic\_net\_baseline}},0.0065883156700752,\texttt{\seqsplit{pls\_macro}},1.28733034812868
+DGS3MO robustness,99585,61575,\texttt{\seqsplit{gbrt\_baseline}},0.0070051078576909,\texttt{\seqsplit{pls\_macro}},1.3299716676321862
