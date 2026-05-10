@@ -19,7 +19,7 @@ Run the notebooks in this sequence:
 3. `02_tree_models.ipynb`: estimates gradient-boosted regression trees and random forests.
 4. `03_nn_models.ipynb`: estimates one-, two-, and three-layer neural networks.
 5. `99_master_comparison.ipynb`: builds comparison outputs across all completed model runs.
-6. `04_vn30_sp500_benchmarks.ipynb`: constructs benchmark comparisons after model outputs exist.
+6. `04_vn30_benchmark.ipynb`: constructs the VN30-style benchmark comparison after model outputs exist.
 
 ## Main Output Locations
 

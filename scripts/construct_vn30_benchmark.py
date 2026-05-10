@@ -4,27 +4,22 @@ import argparse
 import csv
 import math
 from collections import defaultdict
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
-from urllib.request import Request, urlopen
 
 
 SCRIPT_PATH = Path(__file__).resolve()
 MODELS_ROOT = SCRIPT_PATH.parents[1]
 DEFAULT_PANEL_PATH = MODELS_ROOT / "data/processed/vietnam/macro_2008_2024_vn1y/prepared_panel.csv"
 DEFAULT_OUTPUT_BASE = MODELS_ROOT / "outputs/vietnam/macro_2008_2024_vn1y"
-DEFAULT_OUTPUT_DIR = MODELS_ROOT / "outputs/benchmarks/vn30_sp500_2016_2024"
-DEFAULT_SP500_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+DEFAULT_OUTPUT_DIR = MODELS_ROOT / "outputs/benchmarks/vn30_2016_2024"
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Construct VN30-style and S&P 500 benchmark series.")
+    parser = argparse.ArgumentParser(description="Construct the VN30-style benchmark series used in the dissertation.")
     parser.add_argument("--panel", type=Path, default=DEFAULT_PANEL_PATH)
     parser.add_argument("--model-output", type=Path, default=DEFAULT_OUTPUT_BASE)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
-    parser.add_argument("--sp500-csv", type=Path, default=None)
-    parser.add_argument("--sp500-url", default=DEFAULT_SP500_URL)
-    parser.add_argument("--no-sp500-download", action="store_true")
     parser.add_argument("--rebalance-months", type=int, default=6)
     parser.add_argument("--top-n", type=int, default=30)
     parser.add_argument("--lookback-months", type=int, default=8)
@@ -319,87 +314,6 @@ def summarize_vn30(monthly_rows: list[dict[str, object]]) -> list[dict[str, obje
     return output_rows
 
 
-def fetch_sp500_csv(sp500_url: str) -> list[dict[str, str]]:
-    request = Request(sp500_url, headers={"User-Agent": "Mozilla/5.0"})
-    with urlopen(request, timeout=30) as response:
-        text = response.read().decode("utf-8")
-    reader = csv.DictReader(text.splitlines())
-    return list(reader)
-
-
-def load_sp500_rows(sp500_csv: Path | None, sp500_url: str, allow_download: bool) -> list[dict[str, str]]:
-    if sp500_csv is not None and sp500_csv.exists():
-        return load_csv(sp500_csv)
-    if allow_download:
-        return fetch_sp500_csv(sp500_url)
-    return []
-
-
-def previous_month_key(month_end: str) -> str:
-    d = datetime.strptime(month_end, "%Y-%m-%d").date()
-    if d.month == 1:
-        return date(d.year - 1, 12, 1).strftime("%Y-%m")
-    return date(d.year, d.month - 1, 1).strftime("%Y-%m")
-
-
-def build_sp500_proxy(sp500_rows: list[dict[str, str]], test_months: list[str]) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
-    if not sp500_rows:
-        return [], []
-
-    month_end_prices: dict[str, tuple[str, float]] = {}
-    for row in sp500_rows:
-        raw_date = row.get("observation_date") or row.get("DATE") or row.get("date")
-        raw_value = row.get("SP500") or row.get("sp500") or row.get("value")
-        value = to_float(raw_value)
-        if raw_date is None or value is None:
-            continue
-        obs_date = datetime.strptime(raw_date, "%Y-%m-%d").date()
-        month_key = obs_date.strftime("%Y-%m")
-        if month_key not in month_end_prices or raw_date > month_end_prices[month_key][0]:
-            month_end_prices[month_key] = (raw_date, value)
-
-    monthly_rows = []
-    for portfolio_month in test_months:
-        month_key = portfolio_month[:7]
-        prior_key = previous_month_key(portfolio_month)
-        return_value = None
-        obs_date = ""
-        if month_key in month_end_prices and prior_key in month_end_prices:
-            obs_date, price = month_end_prices[month_key]
-            _, prior_price = month_end_prices[prior_key]
-            if prior_price > 0:
-                return_value = price / prior_price - 1.0
-        monthly_rows.append(
-            {
-                "portfolio_month": portfolio_month,
-                "observation_date": obs_date,
-                "sp500_price_return": return_value,
-            }
-        )
-
-    cumulative = cumulative_path([to_float(str(row["sp500_price_return"])) if row["sp500_price_return"] is not None else None for row in monthly_rows])
-    for row, cumulative_value in zip(monthly_rows, cumulative):
-        row["cum_sp500_price_return"] = cumulative_value
-
-    raw = [to_float(str(row["sp500_price_return"])) if row["sp500_price_return"] is not None else None for row in monthly_rows]
-    vol = sample_stdev(raw)
-    summary_rows = [
-        {
-            "series": "sp500_price_proxy",
-            "source": "FRED_SP500_price_index",
-            "months": len([x for x in raw if x is not None]),
-            "start": monthly_rows[0]["portfolio_month"] if monthly_rows else "",
-            "end": monthly_rows[-1]["portfolio_month"] if monthly_rows else "",
-            "mean_monthly_return": mean(raw),
-            "mean_monthly_excess_return": None,
-            "monthly_volatility": vol,
-            "annualized_sharpe": annualized_sharpe(mean(raw), vol),
-            "cumulative_return": cumulative_return(raw),
-        }
-    ]
-    return monthly_rows, summary_rows
-
-
 def collect_model_strategy_summaries(model_output: Path) -> list[dict[str, object]]:
     rows = []
     for model_dir in sorted(path for path in model_output.iterdir() if path.is_dir()):
@@ -463,10 +377,7 @@ def collect_model_strategy_monthly_curves(model_output: Path) -> list[dict[str, 
     return output
 
 
-def build_benchmark_curve_data(
-    vn30_monthly: list[dict[str, object]],
-    sp500_monthly: list[dict[str, object]],
-) -> list[dict[str, object]]:
+def build_benchmark_curve_data(vn30_monthly: list[dict[str, object]]) -> list[dict[str, object]]:
     output = []
     for weighting in ("ew", "vw"):
         raw_col = f"return_{weighting}"
@@ -485,20 +396,6 @@ def build_benchmark_curve_data(
                     "cumulative_excess_return": row[f"cum_{excess_col}"],
                 }
             )
-    for row in sp500_monthly:
-        output.append(
-            {
-                "series": "sp500_price_proxy",
-                "type": "benchmark",
-                "strategy": "long_only_index_proxy",
-                "weighting": "price",
-                "portfolio_month": row["portfolio_month"],
-                "return": row["sp500_price_return"],
-                "excess_return": None,
-                "cumulative_return": row["cum_sp500_price_return"],
-                "cumulative_excess_return": None,
-            }
-        )
     output.sort(key=lambda row: (str(row["series"]), str(row["strategy"]), str(row["weighting"]), str(row["portfolio_month"])))
     return output
 
@@ -548,17 +445,16 @@ def build_comparison_snapshot(benchmark_summary: list[dict[str, object]], model_
     return snapshot
 
 
-def write_readme(path: Path, args: argparse.Namespace, sp500_available: bool) -> None:
-    text = f"""# VN30 and S&P 500 benchmark construction
+def write_readme(path: Path, args: argparse.Namespace) -> None:
+    text = f"""# VN30-style benchmark construction
 
-This folder is generated by `02 models/scripts/construct_vn30_sp500_benchmarks.py`.
+This folder is generated by `scripts/construct_vn30_benchmark.py`.
 
 ## Main files
 
 - `vn30_proxy_monthly.csv`: monthly equal-weight and value-weight returns for a VN30-style proxy.
 - `vn30_proxy_membership.csv`: six-month rebalance membership and formation weights.
 - `vn30_proxy_rebalances.csv`: rebalance diagnostics and eligibility counts.
-- `sp500_proxy_monthly.csv`: same-window S&P 500 price-return proxy, if source data are available.
 - `benchmark_summary.csv`: benchmark performance summary.
 - `model_strategy_summary.csv`: copied model strategy summaries for comparison.
 - `combined_curve_data.csv`: monthly cumulative benchmark and model curves in one format for later figures.
@@ -573,12 +469,6 @@ Formation weights are value weights based on market capitalization and are renor
 The eligibility screen requires positive market capitalization, a valid one-month-ahead return, at least {args.min_history_obs}
 monthly observations in the previous {args.lookback_months} calendar months, and at least {args.min_nonzero_ret}
 non-zero realized monthly returns over that same lookback window. This avoids including stale or pre-listing placeholder rows as index constituents.
-
-## S&P 500 proxy
-
-S&P 500 status: {"available" if sp500_available else "not available"}.
-When available, it is a price-return proxy from FRED's `SP500` series. It is not a total-return index and does not subtract a US risk-free rate.
-Use it only as a provisional visual comparison until the final S&P 500 source data are supplied.
 """
     (path / "README.md").write_text(text, encoding="utf-8")
 
@@ -609,13 +499,10 @@ def main() -> None:
     )
     vn30_summary = summarize_vn30(vn30_monthly)
 
-    sp500_rows = load_sp500_rows(args.sp500_csv, args.sp500_url, not args.no_sp500_download)
-    sp500_monthly, sp500_summary = build_sp500_proxy(sp500_rows, test_months)
-
-    benchmark_summary = vn30_summary + sp500_summary
+    benchmark_summary = vn30_summary
     model_strategy_summary = collect_model_strategy_summaries(args.model_output)
     model_curve_data = collect_model_strategy_monthly_curves(args.model_output)
-    benchmark_curve_data = build_benchmark_curve_data(vn30_monthly, sp500_monthly)
+    benchmark_curve_data = build_benchmark_curve_data(vn30_monthly)
     comparison_snapshot = build_comparison_snapshot(benchmark_summary, model_strategy_summary)
 
     write_csv(
@@ -649,11 +536,6 @@ def main() -> None:
         ["rebalance_date", "first_portfolio_month", "eligible_universe", "selected_assets", "top_n", "lookback_months", "min_history_obs", "min_nonzero_ret"],
     )
     write_csv(
-        args.output_dir / "sp500_proxy_monthly.csv",
-        sp500_monthly,
-        ["portfolio_month", "observation_date", "sp500_price_return", "cum_sp500_price_return"],
-    )
-    write_csv(
         args.output_dir / "benchmark_summary.csv",
         benchmark_summary,
         ["series", "source", "months", "start", "end", "mean_monthly_return", "mean_monthly_excess_return", "monthly_volatility", "annualized_sharpe", "cumulative_return"],
@@ -672,7 +554,7 @@ def main() -> None:
         comparison_snapshot,
         ["series", "type", "strategy", "months", "mean_monthly_return", "mean_monthly_excess_return", "monthly_volatility", "annualized_sharpe", "cumulative_return"],
     )
-    write_readme(args.output_dir, args, bool(sp500_monthly))
+    write_readme(args.output_dir, args)
 
     print(f"Wrote benchmark outputs to: {args.output_dir}")
     print(f"Test window: {test_months[0]} to {test_months[-1]} ({len(test_months)} months)")

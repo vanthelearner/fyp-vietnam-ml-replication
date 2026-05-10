@@ -45,8 +45,8 @@ def main() -> None:
         raise SystemExit("Expected 24 model variants in long_short_comparison.csv")
     if not common_rows:
         raise SystemExit("common_rows.csv is empty")
-    if not benchmark:
-        raise SystemExit("benchmark_summary.csv is empty")
+    if len(benchmark) != 2:
+        raise SystemExit("Expected 2 VN30-style benchmark rows in benchmark_summary.csv")
 
     first_metric = metrics[0]
     common_sample = next(

@@ -38,8 +38,6 @@ These files are intended to support inspection of the reported model results wit
 
 `results_summary/paper_figures/` contains figure PDFs generated for the dissertation evidence set.
 
-`results_summary/audits/` contains audit notes and reference checks used during the final paper revision.
-
 ## Benchmark Evidence
 
 `results_summary/benchmark/` contains aggregate benchmark summaries and curve data from the VN30-style benchmark exercise. Stock-level VN30 membership files are excluded from public release.

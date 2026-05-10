@@ -45,7 +45,7 @@ After placing the required licensed input files in the documented `data/` paths,
 3. `notebooks/02_tree_models.ipynb`
 4. `notebooks/03_nn_models.ipynb`
 5. `notebooks/99_master_comparison.ipynb`
-6. `notebooks/04_vn30_sp500_benchmarks.ipynb`
+6. `notebooks/04_vn30_benchmark.ipynb`
 
 For Google Colab, upload this repository folder to Google Drive as:
 
