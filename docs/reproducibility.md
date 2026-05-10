@@ -8,13 +8,13 @@ The code was designed to run in Google Colab and in a local Python environment. 
 pip install -r requirements.txt
 ```
 
-The original VN1Y rerun used Python packages listed in `requirements.txt`, including `numpy`, `pandas`, `scikit-learn`, `statsmodels`, `tensorflow`, and `pyarrow`.
+The final pipeline uses packages listed in `requirements.txt`, including `numpy`, `pandas`, `scikit-learn`, `statsmodels`, `tensorflow`, and `pyarrow`.
 
 ## Run Order
 
 Run the notebooks in this sequence:
 
-1. `00_prepare_country_macro.ipynb`: prepares the Vietnam panel, merges the Vietnam risk-free rate, constructs excess returns, and adds macro predictors.
+1. `00_prepare_country_macro.ipynb`: prepares the Vietnam panel, merges the Vietnam one-year risk-free-rate input, constructs excess returns, and adds macro predictors.
 2. `01_linear_models.ipynb`: estimates OLS, Huber, elastic net, PLS, and PCR variants.
 3. `02_tree_models.ipynb`: estimates gradient-boosted regression trees and random forests.
 4. `03_nn_models.ipynb`: estimates one-, two-, and three-layer neural networks.
@@ -23,11 +23,13 @@ Run the notebooks in this sequence:
 
 ## Main Output Locations
 
-Full reruns write to:
+Full reruns write to the internal run group:
 
 ```text
 outputs/vietnam/macro_2008_2024_vn1y/
 ```
+
+In this path name, `vn1y` denotes the Vietnam one-year risk-free-rate specification.
 
 Key aggregate comparison outputs are:
 
@@ -39,21 +41,11 @@ outputs/vietnam/macro_2008_2024_vn1y/comparisons/dm_display.csv
 outputs/vietnam/macro_2008_2024_vn1y/comparisons/feature_coverage.csv
 ```
 
-## Final Evidence Snapshot
+## Included Evidence Snapshot
 
-`results_summary/` is a frozen aggregate snapshot from the final VN1Y rerun used for the dissertation draft. It is included so that readers can inspect the paper-level evidence without accessing licensed row-level data.
+`results_summary/` is a frozen aggregate snapshot from the final dissertation run. It allows readers to inspect the paper-level evidence without access to licensed row-level data.
 
-In the private local handover folder, the full VN1Y run should also be available under:
-
-```text
-data/
-outputs/vietnam/macro_2008_2024_vn1y/
-outputs/benchmarks/vn30_sp500_2016_2024/
-```
-
-## Expected Final VN1Y Run Shape
-
-The final VN1Y run has:
+The final run has:
 
 - 24 model variants.
 - 99,585 prepared stock-month rows.
@@ -61,5 +53,3 @@ The final VN1Y run has:
 - 96 test months in the main comparison outputs.
 
 Use `scripts/verify_result_summaries.py` to check that the included evidence snapshot still matches these headline counts.
-
-Use `scripts/verify_private_handover.py` to check the local private data and output files.

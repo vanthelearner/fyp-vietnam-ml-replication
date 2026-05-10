@@ -2,7 +2,7 @@
 
 ## Public Result Snapshot
 
-The folder `results_summary/` contains aggregate evidence copied from the final VN1Y rerun and the final dissertation evidence folder.
+The folder `results_summary/` contains aggregate evidence copied from the final dissertation run and the final paper evidence folder.
 
 ## Model Comparison Outputs
 
@@ -17,7 +17,7 @@ The folder `results_summary/` contains aggregate evidence copied from the final 
 - `portfolio_curve_data.csv`: aggregate portfolio curve data used for visual evidence.
 - `preparation_diagnostics.csv`, `split_summary.csv`, `common_rows.csv`: sample and preparation diagnostics.
 
-The row-level `prepared_panel_snapshot.csv` is intentionally excluded.
+The public repository excludes row-level prepared-panel snapshots, stock-level predictions, decile membership files, and other row-level model outputs.
 
 ## Per-Model Summaries
 
@@ -30,7 +30,7 @@ The row-level `prepared_panel_snapshot.csv` is intentionally excluded.
 - `fit_summary.csv`
 - `split_diagnostics.csv`
 
-It excludes predictions, decile membership, and row-level portfolio assignment files.
+These files are intended to support inspection of the reported model results without redistributing licensed stock-level data.
 
 ## Paper Evidence
 
@@ -43,11 +43,3 @@ It excludes predictions, decile membership, and row-level portfolio assignment f
 ## Benchmark Evidence
 
 `results_summary/benchmark/` contains aggregate benchmark summaries and curve data from the VN30-style benchmark exercise. Stock-level VN30 membership files are excluded from public release.
-
-The complete local private benchmark output, if present, is stored at:
-
-```text
-outputs/benchmarks/vn30_sp500_2016_2024/
-```
-
-This private output includes the full VN30 proxy membership and monthly benchmark files.

@@ -1,50 +1,33 @@
 # Data Availability
 
-## Two Versions Of The Same Folder
-
-This folder is designed to support both a private handover and a public GitHub release.
-
-- The private local folder may contain licensed raw inputs, processed data, and full outputs under `data/` and `outputs/`.
-- The public GitHub version excludes those files through `.gitignore` and retains code, documentation, cleaned notebooks, and aggregate evidence only.
+This repository provides code, cleaned notebooks, aggregate model-output summaries, and paper-level evidence files. It does not redistribute the raw or processed stock-level data.
 
 ## Publicly Included
 
-This replication package includes:
+This repository includes:
 
 - Python source code and cleaned notebooks.
 - Aggregate model-performance summaries.
-- Paper table CSVs and figure PDFs used in the final VN1Y draft.
-- A manifest of excluded restricted files.
+- Paper table CSVs and figure PDFs.
+- Documentation for the data schema and reproducibility workflow.
 
-## Included Only In The Private Local Handover
+## Required Licensed Inputs
 
-The following files may be present locally but are intentionally excluded from public release:
+Full reruns require data from licensed sources:
 
-- Bloomberg-derived stock panel: `data/raw/ml_ready/Vietnam_ML_Master.csv`
-- S&P Global Capital IQ export: `data/reference/SPGlobal_MarketCharts_02-May-2026.xlsx`
-- Vietnam one-year bond risk-free-rate file: `data/reference/risk_free.csv`
-- Country factor input file: `data/reference/vnm_all_factors_monthly_vw_cap.csv`
-- Processed stock-month model panel: `data/processed/vietnam/macro_2008_2024_vn1y/prepared_panel.csv`
-- Full VN1Y model outputs containing stock-level predictions and decile membership: `outputs/vietnam/macro_2008_2024_vn1y/`
-- Full VN30-style benchmark outputs: `outputs/benchmarks/vn30_sp500_2016_2024/`
-
-The file `private_archive_manifest/private_handover_manifest.csv` records relative paths, file sizes, and hashes for the ignored private files in the local handover folder.
-
-## Required Private Inputs For Full Reproduction
-
-If the private handover files are absent, place the following files in the repository before running from scratch:
-
-```text
-data/raw/ml_ready/Vietnam_ML_Master.csv
-data/reference/risk_free.csv
-data/reference/vnm_all_factors_monthly_vw_cap.csv
-```
+- Bloomberg-derived Vietnam stock-characteristic panel: `data/raw/ml_ready/Vietnam_ML_Master.csv`
+- S&P Global Capital IQ Vietnam one-year government bond benchmark, processed as the risk-free-rate file: `data/reference/risk_free.csv`
+- Vietnam country-level factor file for the macro specification: `data/reference/vnm_all_factors_monthly_vw_cap.csv`
 
 Optional, for provenance of the risk-free-rate construction:
 
 ```text
 data/reference/SPGlobal_MarketCharts_02-May-2026.xlsx
 ```
+
+The public repository intentionally excludes raw Bloomberg exports, Capital IQ workbooks, processed stock-month panels, stock-level predictions, decile membership files, and full row-level model outputs.
+
+Researchers who wish to discuss the required data inputs may contact me via GitHub or the contact details listed in the dissertation.
 
 ## Risk-Free Rate
 
@@ -64,4 +47,4 @@ observation_date,VN_1Y_BOND
 
 ## Licensing Note
 
-The raw and processed datasets cannot be redistributed without checking the relevant Bloomberg and S&P Global Capital IQ license terms. The public repository is therefore a code and aggregate-evidence release, not a full open-data release.
+The raw and processed datasets cannot be redistributed without the relevant Bloomberg and S&P Global Capital IQ permissions. This repository should therefore be read as a code and aggregate-evidence release, not as a full open-data release.

@@ -1,10 +1,10 @@
 # Input Data Dictionary
 
-This file documents the expected schema for private input files. The public repository does not include the raw data.
+This file documents the expected schema for the restricted input files. The public repository does not include the raw or processed stock-level data.
 
 ## `data/raw/ml_ready/Vietnam_ML_Master.csv`
 
-Expected shape in the final rerun archive: 116,600 rows and 65 columns.
+Expected shape in the final run: 116,600 rows and 65 columns.
 
 Core identifiers and returns:
 
@@ -55,7 +55,7 @@ sector_Financial, sector_Industrial, sector_Technology, sector_Utilities
 
 ## `data/reference/risk_free.csv`
 
-Expected shape in the final rerun archive: 4,996 rows and 2 columns.
+Expected shape in the final run: 4,996 rows and 2 columns.
 
 ```text
 observation_date,VN_1Y_BOND
@@ -63,7 +63,7 @@ observation_date,VN_1Y_BOND
 
 ## `data/reference/vnm_all_factors_monthly_vw_cap.csv`
 
-Expected shape in the final rerun archive: 21,267 rows and 9 columns.
+Expected shape in the final run: 21,267 rows and 9 columns.
 
 ```text
 location,name,freq,weighting,direction,n_stocks,n_stocks_min,date,ret
@@ -76,6 +76,8 @@ The preparation step writes:
 ```text
 data/processed/vietnam/macro_2008_2024_vn1y/prepared_panel.csv
 ```
+
+In this path name, `vn1y` denotes the Vietnam one-year risk-free-rate specification.
 
 Expected final shape: 99,585 rows and 87 columns. Important added fields include:
 
